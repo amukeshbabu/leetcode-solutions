@@ -1,11 +1,5 @@
 class Solution {
     public boolean canAliceWin(int n) {
-        boolean alice = false;
-        if(n > 10){
-            alice = true;
-        }else{
-            alice = false;
-        }
-        return alice;
+        return (0x61F03F807FC00L >> n & 1) == 1;
     }
 }
